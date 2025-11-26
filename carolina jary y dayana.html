@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Paleoclimatología</title>
+
+<style>
+body {
+    margin: 0;
+    background-color: #d6eaff; /* Azul claro */
+    font-family: Arial, sans-serif;
+}
+
+/* Títulos */
+h1, h2 {
+    color: #0b2e5e;
+    text-shadow: 1px 1px 2px #000;
+}
+h1 {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 3px solid white;
+    font-family: 'Courier New', monospace;
+}
+p, li {
+    color: #0b2e5e;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Imágenes */
+img.imagen-pequena {
+    width: 200px;
+    margin: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Sidebar */
+.sidebar {
+    height: 100vh;
+    width: 220px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #0b2e5e; /* Azul oscuro */
+    padding-top: 20px;
+}
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.sidebar a:hover {
+    background-color: #1a4b89; /* Azul más claro */
+}
+
+/* Contenido */
+.content {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* Cajas (viñetas) */
+.caja {
+    border: 2px solid #8bb8ff; /* Bordes azules */
+    background-color: #e4f0ff; /* Azul pastel */
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 2px 2px 6px #3d5a80;
+    display: none;
+}
+.caja.active {
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <a onclick="mostrarSeccion('inicio')">Inicio</a>
+    <a onclick="mostrarSeccion('ciencias')">Ciencias</a>
+    <a onclick="mostrarSeccion('ingles')">Inglés</a>
+    <a onclick="mostrarSeccion('espanol')">Español</a>
+    <a onclick="mostrarSeccion('edfisica')">Ed. Física</a>
+    <a onclick="mostrarSeccion('edambiental')">Ed. Ambiental</a>
+    <a onclick="mostrarSeccion('informatica')">Informática</a>
+    <a onclick="mostrarSeccion('matematicas')">Matemáticas</a>
+</div>
+
+<!-- Contenido -->
+<div class="content">
+<h1>Paleoclimatología</h1>
+
+<!-- INICIO -->
+<div class="caja" id="inicio">
+    <h2>Bienvenido</h2>
+    <p>
+        La <b>paleoclimatología</b> es la ciencia que estudia los climas del pasado de la Tierra,
+        analizando indicadores naturales como anillos de árboles, núcleos de hielo, corales y
+        sedimentos marinos. Con esta información se pueden entender los cambios climáticos a lo
+        largo del tiempo y mejorar la predicción del clima futuro.
+    </p>
+
+    <h3>¿Cómo se estudia?</h3>
+    <ul>
+        <li><b>Hielos polares</b></li>
+        <li><b>Sedimentos oceánicos</b></li>
+        <li><b>Anillos de los árboles</b></li>
+        <li><b>Corales</b></li>
+    </ul>
+
+    <div>
+        <img class="imagen-pequena"
+             src="https://cdn0.ecologiaverde.com/es/posts/0/6/8/que_es_y_que_estudia_la_paleoclimatologia_3860_0_600.jpg"
+             alt="Sequía">
+
+        <img class="imagen-pequena"
+             src="https://img.freepik.com/vector-gratis/ilustracion-contaminaciones-tierra_1308-39766.jpg"
+             alt="Contaminación">
+    </div>
+</div>
+
+<!-- CIENCIAS -->
+<div class="caja" id="ciencias">
+    <h2>Ciencias</h2>
+    <p>Aprendimos sobre cómo estudiar el clima del pasado mediante indicadores naturales.</p>
+</div>
+
+<!-- ESPAÑOL -->
+<div class="caja" id="espanol">
+    <h2>Español</h2>
+    <p>Escribimos una historia creada por nosotros sobre paleoclimatología.</p>
+</div>
+
+<!-- INGLÉS -->
+<div class="caja" id="ingles">
+    <h2>English</h2>
+    <p>
+        We created a glossary, a comic based on our paleoclimatology story,
+        and a timeline showing ancient climate eras.
+    </p>
+</div>
+
+<!-- EDUCACIÓN FÍSICA -->
+<div class="caja" id="edfisica">
+    <h2>Educación Física</h2>
+    <p>Tomamos temperatura, frecuencia cardíaca y respiratoria en varios ejercicios.</p>
+</div>
+
+<!-- EDUCACIÓN AMBIENTAL -->
+<div class="caja" id="edambiental">
+    <h2>Educación Ambiental</h2>
+    <p>Estudiamos cómo proteger el medio ambiente y reducir la contaminación.</p>
+</div>
+
+<!-- INFORMÁTICA -->
+<div class="caja" id="informatica">
+    <h2>Informática</h2>
+    <p>Creamos páginas web para presentar los trabajos del proyecto.</p>
+</div>
+
+<!-- MATEMÁTICAS -->
+<div class="caja" id="matematicas">
+    <h2>Matemáticas</h2>
+    <p>Analizamos gráficas y datos relacionados con el clima.</p>
+</div>
+</div>
+
+<!-- Script para cambiar de viñeta -->
+<script>
+function mostrarSeccion(id) {
+    document.querySelectorAll('.caja').forEach(seccion => {
+        seccion.classList.remove('active');
+    });
+    document.getElementById(id).classList.add('active');
+}
+
+// Mostrar Inicio al cargar
+mostrarSeccion('inicio');
+</script>
+
+</body>
+</html>
